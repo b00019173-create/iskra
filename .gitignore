@@ -1,0 +1,13 @@
+node_modules/
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+*.keystore
+*.jks
+*.apk
+*.zip
+APK/
+Искра для Windows/
+__pycache__/

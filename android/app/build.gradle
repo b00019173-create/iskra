@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.iskra.motion'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'app.iskra.motion'
+        minSdk 26
+        targetSdk 34
+        versionCode 4
+        versionName '2.1.1'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // подписано debug-ключом, чтобы APK ставился на телефон напрямую
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+    implementation 'androidx.core:core:1.13.1'
+}
